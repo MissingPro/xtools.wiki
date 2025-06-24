@@ -3,4 +3,4 @@ Example: If my variable is called "C" and I wanted to set "C" to whatever Z+A is
 if <"Y"="5"> then {
 set var "C" = Z+A
 }
-See also: Set (command), Else (wrapper extension)
+See also: [Set (command)](https://github.com/MissingPro/xtools/wiki/Set-(command)), [Else (wrapper extension)](https://github.com/MissingPro/xtools/wiki/Else-(wrapper-extension))
