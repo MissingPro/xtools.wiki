@@ -9,4 +9,4 @@ If my variable is called "A" and I wanted to set "A" to whatever Y+Z is, I'd do 
 set var "A" = Y+Z
 If my variable is called "B" and I wanted to set "B' to whatever A is, I'd do this:
 set var "B" = A
-See also: Change (command)
+See also: [Change (command)](https://github.com/MissingPro/xtools/wiki/Change-(command))
