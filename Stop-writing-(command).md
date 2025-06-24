@@ -5,4 +5,4 @@ if <"G"="f***"> then {
 say "Woah woah woah! We don't allow swear words in this fantasy world. Try that again, chap!"
 stopwriting
 }
-See also: Write (command)
+See also: [Write (command)](https://github.com/MissingPro/xtools/wiki/Write-(command))
