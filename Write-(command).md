@@ -5,4 +5,4 @@ say "I hear you are interested in the wild world of magic, aren't you?"
 say "Well, guess what? I've got everything you need to become the master of these crazy powers!"
 say "But, wait... Say, what's your name, again?"
 write G
-See also: Stop writing (command)
+See also: [Stop writing (command)](https://github.com/MissingPro/xtools/wiki/Stop-writing-(command))
