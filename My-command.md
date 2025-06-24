@@ -1,3 +1,3 @@
 You can input this command so long as the command has been set up with the Set up my command wrapper (listed above).
 Example: If I have already told my program what to do if I call "dofvariable" with the SUMC wrapper, I can pop in "dofvariable" in the midst of my program so long as the program has already read the SUMC wrapper for "dofvariable".
-See also: SUMC (short for Set up my command, wrapper)
+See also: [SUMC (short for Set up my command, wrapper)](https://github.com/MissingPro/xtools/wiki/Set-up-my-command-(SUMC-for-short)-wrapper)
