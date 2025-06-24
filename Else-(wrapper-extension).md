@@ -5,4 +5,4 @@ set var "D" = A+C
 } else <"X"="Test"> {
 set var "E" = Y+Z
 }
-See also: If then (wrapper), Set (command)
+See also: If then (wrapper), [Set (command)](https://github.com/MissingPro/xtools/wiki/Set-(command))
