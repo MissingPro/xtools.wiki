@@ -3,4 +3,4 @@ Example: If I want to make a command called "dofvariable" where, whenever I call
 sumc "dofvariable" {
 set "F" = "10"
 }
-See also: My command
+See also: [My command](https://github.com/MissingPro/xtools/wiki/My-command)
